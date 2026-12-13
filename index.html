@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly | Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="weather-container">
+
+        <header class="header">
+            <div class="logo">weatherly<span>.</span></div>
+            <p>YOUR DAILY WEATHER UPDATE</p>
+        </header>
+
+        <section class="search-box">
+            <input type="text" id="city-input" placeholder="Search a city...">
+            <button id="search-btn">Search</button>
+        </section>
+
+        <p id="error-message"></p>
+
+        <section class="weather-info">
+
+            <div class="location">
+                <div>
+                    <p class="label">CURRENT LOCATION</p>
+                    <h2 id="city-name">Your City</h2>
+                </div>
+                <span class="location-icon">⌖</span>
+            </div>
+
+            <div class="main-weather">
+                <div>
+                    <p class="label">CURRENT TEMPERATURE</p>
+                    <h1 id="temperature">--°</h1>
+                    <p id="description">Search for a city</p>
+                </div>
+
+                <div class="weather-symbol" id="weather-icon">☀</div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <span class="detail-icon">◉</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span class="detail-icon">↝</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Weather information, made simple.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
